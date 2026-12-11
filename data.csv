@@ -1,0 +1,5 @@
+Sample,pH,Temperature
+Spirulina_control, 7.0, 25
+Spirulina_low_light, 7.2, 25
+Spirulina_high_salt, 8.5, 30
+Spirulina_high_temp, 7.8, 35
